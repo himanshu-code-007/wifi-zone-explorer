@@ -1,0 +1,24 @@
+Wi-Fi Zone Explorer - CSV report
+File:   valid.csv
+SHA-256: cf48f8cab537dc217963783d103764261588b4ca852735a7676dae1a30850bc3
+Rule:   whole numbers, -120 to 0 dBm
+
+Rows read:     4
+Rows accepted: 4
+Rows rejected: 0
+
+Per-signal summary (stats use accepted rows; missing counts cover all rows read)
+signal     count    min    max     mean  missing
+signal_1       4    -56    -50   -53.00        0
+signal_2       4    -66    -60   -63.00        0
+signal_3       4    -76    -70   -73.00        0
+signal_4       4    -86    -80   -83.00        0
+signal_5       4    -96    -90   -93.00        0
+signal_6       4    -46    -40   -43.00        0
+signal_7       4    -36    -30   -33.00        0
+
+Accepted rows per room
+  room 1: 1
+  room 2: 1
+  room 3: 1
+  room 4: 1

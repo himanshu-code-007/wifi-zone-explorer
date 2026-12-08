@@ -1,0 +1,23 @@
+$ python -m wifizone rank -45 -50 -50 -60 -70 -70 -80
+Readings: -45 -50 -50 -60 -70 -70 -80
+Strongest: signal_1 (-45 dBm)
+Weakest:   signal_7 (-80 dBm)
+Order:    signal_1 > signal_2 > signal_3 > signal_4 > signal_5 > signal_6 > signal_7
+
+$ python -m wifizone rank -50,-50,-60,-70,-70,-80,-80   # ties
+Readings: -50 -50 -60 -70 -70 -80 -80
+Strongest: signal_1 (-50 dBm)  [tie with signal_2; lowest number wins]
+Weakest:   signal_6 (-80 dBm)  [tie with signal_7; lowest number wins]
+Order:    signal_1 > signal_2 > signal_3 > signal_4 > signal_5 > signal_6 > signal_7
+
+$ python -m wifizone rank -45,,abc,-121,1,-5.5,-60   # malformed
+error: signal_2: value is missing
+error: signal_3: 'abc' is not a whole number (example: -62)
+error: signal_4: -121 is out of range [-120, 0] dBm
+error: signal_5: 1 is out of range [-120, 0] dBm
+error: signal_6: '-5.5' is not a whole number (example: -62)
+hint: give exactly 7 whole numbers in dBm between -120 and 0, e.g. -45 -52 -60 -71 -66 -80 -58 (or one comma-separated string)
+
+$ python -m wifizone rank -45 -50 -60   # wrong count
+error: expected 7 readings, got 3
+hint: give exactly 7 whole numbers in dBm between -120 and 0, e.g. -45 -52 -60 -71 -66 -80 -58 (or one comma-separated string)

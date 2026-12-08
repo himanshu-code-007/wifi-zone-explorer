@@ -1,0 +1,25 @@
+Wi-Fi Zone Explorer - CSV report
+File:   mixed.csv
+SHA-256: 6a08700cb6adc65abeb6bd79be3ee173ffee305de3565593e024c1a4b90ed4d5
+Rule:   whole numbers, -120 to 0 dBm
+
+Rows read:     8
+Rows accepted: 3
+Rows rejected: 5
+
+Per-signal summary (stats use accepted rows; missing counts cover all rows read)
+signal     count    min    max     mean  missing
+signal_1       3    -48    -40   -44.00        0
+signal_2       3    -58    -50   -54.00        0
+signal_3       3    -68    -60   -64.00        1
+signal_4       3    -78    -70   -74.00        0
+signal_5       3    -88    -80   -84.00        0
+signal_6       3    -98    -90   -94.00        0
+signal_7       3   -108   -100  -104.00        0
+
+Rejected rows
+  line 3: expected 7 columns, got 6
+  line 5: signal_3: value is missing
+  line 6: signal_4: 'abc' is not a whole number (example: -62)
+  line 7: signal_1: -150 is out of range [-120, 0] dBm; signal_7: 5 is out of range [-120, 0] dBm
+  line 8: blank line
