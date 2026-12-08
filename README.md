@@ -1,4 +1,4 @@
-# Wi-Fi Indoor Zone Explorer - Task 1 (Python)
+# Wi-Fi Indoor Zone Explorer 
 
 A command-line tool that parses exactly seven Wi-Fi signal-strength readings, ranks them, and validates/summarises CSV files with seven signal columns. Standard library only; `pytest` is needed just for the tests.
 
